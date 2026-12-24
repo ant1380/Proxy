@@ -1,1 +1,1 @@
-{ "name": "relay", "private": true, "scripts": { "start": "bun server.ts" } }
+{ "name": "relay", "private": true, "scripts": { "start": "node server.ts" } }
