@@ -1,1 +1,1 @@
-{ "name": "relay", "private": true, "scripts": { "start": "bun server.ts" } }
+{ "name": "relay", "private": true, "packageManager": "bun@1.4.3", "scripts": { "start": "bun server.ts" }, "devDependencies": { "@types/bun": "^1.1.14" } }
